@@ -1,0 +1,5 @@
+{
+  "classical_ms": 34.1564416885376,
+  "unet_ms": 7.385492324829102,
+  "gpu": "NVIDIA RTX 5000 Ada Generation"
+}

@@ -1,0 +1,51 @@
+{
+  "gray": "green",
+  "fov_erode": 4,
+  "fov_iters": 60,
+  "homomorphic": false,
+  "homo_period": 40.0,
+  "homo_gl": 0.6,
+  "homo_gh": 1.6,
+  "clahe": true,
+  "clahe_clip": 1.0,
+  "clahe_grid": 8,
+  "wiener": true,
+  "wiener_k": 3,
+  "mf_sigmas": [
+    1.0,
+    1.5,
+    2.0
+  ],
+  "mf_lengths": [
+    9,
+    11,
+    13
+  ],
+  "n_orient": 12,
+  "morph_line": 15,
+  "morph_disk": 6,
+  "iuwt_levels": [
+    2,
+    3,
+    4
+  ],
+  "frangi_sigmas": [
+    0.75,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "frangi_beta": 0.5,
+  "fuse": [
+    "mf",
+    "tophat",
+    "frangi"
+  ],
+  "thr_mode": "hysteresis",
+  "thr": 1.2000000000000002,
+  "thr_low": 0.3,
+  "min_size": 100,
+  "global_thr": 0.3,
+  "global_min_size": 100,
+  "otsu_min_size": 0
+}

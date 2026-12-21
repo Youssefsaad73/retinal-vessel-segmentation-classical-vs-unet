@@ -1,0 +1,9 @@
+# Python 3.9; install the CUDA build of PyTorch 2.6 from pytorch.org
+torch==2.6.*
+kornia
+numpy
+scipy
+scikit-image
+pandas
+matplotlib
+Pillow

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tools/
+
+# Not published: the report and the DRIVE dataset (download it from the official site)
+paper/
+data/
+
+# Large intermediate file created by src/evaluate.py
+results/examples.npz
